@@ -1,0 +1,9 @@
+{
+  "network": "localhost",
+  "contracts": {
+    "ConfidentialVoting": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6",
+    "ConfidentialVotingAdvanced": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318"
+  },
+  "blockNumber": 16,
+  "timestamp": "2025-10-05T08:51:22.551Z"
+}

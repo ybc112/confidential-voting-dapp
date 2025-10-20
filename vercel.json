@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "name": "confidential-voting-dapp",
+  "builds": [
+    {
+      "src": "frontend-react/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/frontend-react/$1"
+    }
+  ],
+  "buildCommand": "cd frontend-react && npm run build",
+  "outputDirectory": "frontend-react/dist",
+  "installCommand": "cd frontend-react && npm install"
+}

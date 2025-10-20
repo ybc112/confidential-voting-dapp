@@ -1,0 +1,34 @@
+{
+  "name": "confidential-voting-dapp",
+  "version": "1.0.0",
+  "description": "A confidential voting dApp using Zama's FHE protocol",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "check": "npx hardhat run scripts/check-proposals.js --network localhost",
+    "copy-contracts": "node scripts/copy-contracts.js",
+    "start": "node scripts/start.js"
+  },
+  "keywords": [
+    "fhe",
+    "zama",
+    "voting",
+    "confidential",
+    "blockchain"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.19.0",
+    "solc": "^0.8.24"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "fhevm": "^0.6.2"
+  }
+}

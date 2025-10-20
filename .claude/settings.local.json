@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree -L 2 -I 'node_modules' .)",
+      "WebSearch",
+      "Bash(npx hardhat node:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
